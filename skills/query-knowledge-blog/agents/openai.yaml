@@ -1,0 +1,4 @@
+interface:
+  display_name: "查询个人知识博客"
+  short_description: "搜索云端知识节点并读取相关 Markdown 内容辅助回答问题"
+  default_prompt: "从我的个人知识博客中检索相关节点，并基于找到的文章回答问题。"

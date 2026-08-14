@@ -1,0 +1,4 @@
+interface:
+  display_name: "整理并发布到知识博客"
+  short_description: "自动分类、提取关键词并关联已有文章后发布 Markdown"
+  default_prompt: "分析指定 Markdown，参考博客现有内容完成分类、标签、关键词和文章关联，然后发布。"
